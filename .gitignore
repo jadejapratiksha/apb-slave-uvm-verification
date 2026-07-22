@@ -1,0 +1,21 @@
+# Questa / ModelSim generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.log
+
+# Coverage files
+*.ucdb
+
+# Waveforms
+*.vcd
+*.fst
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
